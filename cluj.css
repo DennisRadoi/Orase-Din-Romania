@@ -1,0 +1,579 @@
+ * {
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+
+@keyframes animatie_dd {
+	0% {
+		background-color: red;
+	}
+
+	50% {
+		background-color: yellow;
+		color: black;
+	}
+
+	100% {
+		background-color: #5963d3;
+	}
+}
+
+body {
+	margin-left: 30px;
+	margin-right: 30px;
+	background-color: #f8f9fa;
+}
+
+header {
+	text-align: center;
+	padding: 22px;
+	background-image: url('pics/cluj_panorama.jpg');
+
+}
+
+header h1 {
+	font-size: 50px;
+	color: white;
+	font-weight: bold;
+}
+
+#navbar 
+{
+    background: linear-gradient(blue, yellow, red);
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 3;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    border-radius: 5px;
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+}
+
+#primajumatate 
+{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+#primajumatate a 
+{
+	color: black;
+	text-decoration: none;
+	margin: 5px 15px;
+	padding: 10px 15px;
+	border: 2px solid white;
+	border-radius: 10px;
+	font-size: 1.8em;
+	font-weight: bold;
+	transition: background-color 1s;
+}
+
+#primajumatate a:hover 
+{
+	background-color: magenta;
+	cursor: pointer;
+}
+
+#optiuni_meniu 
+{
+	list-style-type: none;
+	display: flex;
+	margin-right: 17px;
+
+}
+
+#optiuni_meniu>li 
+{
+	position: relative;
+}
+
+#optiuni_meniu a 
+{
+	color: black;
+	text-decoration: none;
+	margin: 5px 15px;
+	padding: 10px 15px;
+	border: 2px solid white;
+	border-radius: 10px;
+	font-size: 1.8em;
+	font-weight: bold;
+	transition: background-color 1s;
+
+}
+
+#optiuni_meniu a:hover 
+{
+	background-color: magenta;
+	cursor: pointer;
+}
+
+.submeniu 
+{
+	display: none;
+	position: absolute;
+	top: 100%;
+	left: 0;
+	list-style-type: none;
+	border-radius: 10px;
+	margin-top: 10px;
+}
+
+#optiuni_meniu li:hover .submeniu 
+{
+	display: block;
+}
+
+.submeniu li 
+{
+	padding: 10px 0px;
+}
+
+.submeniu a 
+{
+	padding: 10px 15px;
+	color: blue;
+	background-color: lightblue;
+	transition: background-color 0.3s;
+}
+
+.submeniu a:hover 
+{
+	background-color: lightgray;
+}
+
+
+.dropdown 
+{
+	display: none;
+}
+
+.bar 
+{
+	width: 25px;
+	height: 3px;
+	background-color: black;
+	margin: 3px 20px;
+}
+
+#dropdown-icon:hover 
+{
+	cursor: pointer;
+}
+
+#dropdown-content 
+{
+	display: none;
+	position: absolute;
+	background-color: peru;
+	width: 85px;
+	padding: 12px 16px;
+	color: white;
+	border-radius: 8px;
+}
+
+#dropdown-content>a 
+{
+	margin: 5px 0;
+	padding: 2px;
+	transition: background-color 0.1s, transform 0.1s;
+	text-decoration: none;
+	color: #f8f9fa
+}
+
+#dropdown-content>a:hover 
+{
+	background-color: #6570e5;
+	cursor: pointer;
+	transform: translateX(-5px);
+}
+
+.dropdown:hover #dropdown-content 
+{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+#dropdown-icon 
+{
+	display: flex;
+	flex-direction: column;
+}
+
+.dropdown-option:hover 
+{
+	animation: animatie_dd 3s infinite;
+}
+
+@media screen and (max-width: 1200px) 
+{
+	#primajumatate,
+	#optiuni_meniu 
+	{
+		display: none;
+	}
+
+	.dropdown 
+	{
+		display: block;
+	}
+}
+
+
+
+
+#sigla 
+{
+	margin-left: 20px;
+	height: 70px;
+	width: 70px;
+}
+
+main 
+{
+	margin-top: 20px;
+	margin-left: 150px;
+	margin-right: 150px;
+	background-color: gray;
+	color: white;
+	border-radius: 20px;
+	padding: 30px;
+	border-bottom-left-radius: 0;
+	border-bottom-right-radius: 0;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+#etimologie,
+#geografie,
+#istorie 
+{
+	margin-bottom: 80px;
+	font-size: 1.23em;
+}
+
+#etimologie h2,
+#geografie h2,
+#istorie h2 
+{
+	margin-bottom: 10px;
+}
+
+#etimologie p,
+#geografie p,
+#istorie p 
+{
+	line-height: 1.7;
+	text-align: justify;
+	margin-left: 10px;
+}
+
+#etimologie p 
+{
+	margin-bottom: 10px;
+}
+
+#buton_cazare_animat 
+{
+
+	padding: 13px 30px;
+	border: 2px solid #8b008b;
+	font-size: 15px;
+	font-weight: 600;
+	text-transform: capitalize;
+	color: #000000;
+	overflow: hidden;
+	transition: color 0.3s ease-in-out;
+	text-decoration: none;
+	margin-left: 4px;
+	margin-bottom: 0;
+}
+
+#buton_cazare_animat:hover 
+{
+	color: white;
+}
+
+#poza,
+#poza2 
+{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+#poza img,
+#poza2 img 
+{
+	border-radius: 20px;
+	width: 70%;
+	transition: transform 1s ease-in-out;
+}
+
+#poza img:hover,
+#poza2 img:hover 
+{
+	transform: scale(1.09);
+}
+
+#istorie p 
+{
+	margin-bottom: 18px;
+}
+
+#teatru h2 
+{
+	text-align: Center;
+	margin-bottom: 8px;
+	font-size: 30px;
+}
+
+#poza2 
+{
+	margin-bottom: 17px;
+}
+
+#paragraf_teatru 
+{
+	background-color: peachpuff;
+	color: black;
+	border-radius: 30px;
+	padding: 16px;
+	line-height: 1.7;
+	text-align: justify;
+	font-size: 1.3em;
+	margin-right: 12px;
+	margin-left: 12px;
+
+}
+
+#paragraf_teatru p 
+{
+	margin-bottom: 15px;
+}
+
+#muzeu 
+{
+	margin-top: 70px;
+}
+
+#container_poze 
+{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 30px;
+	flex-direction: row;
+}
+
+#muzeu h2 
+{
+	margin-bottom: 16px;
+	text-align: center;
+	font-size: 40px;
+}
+
+.photo 
+{
+	text-align: center;
+}
+
+.photo figure 
+{
+	margin: 0;
+}
+
+.photo figcaption 
+{
+	font-weight: 550;
+	font-size: 17px;
+}
+
+.photo img 
+{
+	width: 340px;
+	height: 250px;
+	border-radius: 29px;
+	transition: transform 2s ease-in-out;
+}
+
+.photo img:hover 
+{
+	transform: scale(1.10);
+}
+
+footer 
+{
+	background-color: blue;
+	color: white;
+	padding: 20px;
+	text-align: center;
+	border-top: 3px solid #cc5500;
+	font-size: 20px;
+	margin-left: 150px;
+	margin-right: 150px;
+}
+
+
+#butonFooter 
+{
+	color: beige;
+	background-color: orange;
+	padding: 10px;
+	display: inline-block;
+	border-radius: 15px;
+	padding-bottom: 10px;
+
+}
+
+#butonFooter a
+ {
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+@media (max-width: 600px) 
+{
+	header h1 
+	{
+		font-size: 2em;
+	}
+
+	#navbar 
+	{
+		flex-direction: column;
+		height: auto;
+		padding: 10px 0;
+	}
+
+	#primajumatate a,
+	#optiuni_meniu a 
+	{
+		font-size: 1em;
+		padding: 5px 10px;
+	}
+
+	main 
+	{
+		padding: 15px;
+		width: 100%;
+		margin-bottom:200px;
+	}
+
+	#container_poze 
+	{
+		flex-direction: column;
+		gap: 15px;
+	}
+
+	.photo img 
+	{
+		max-width: 90%;
+	}
+
+	footer 
+	{
+		font-size: 0.8em;
+	}
+}
+
+
+@media screen and (max-width:1200px) 
+{
+	#container_poze 
+	{
+		display: flex;
+		flex-direction: column;
+	}
+	h2 
+	{
+		text-align: center;
+	}
+}
+
+
+#butonFooter a::before 
+{
+	content: "⬆ ";
+	color: white;
+	margin-right: 5px;
+	font-size: 1.2em;
+}
+
+#butonFooter a:hover::before 
+{
+	color: yellow;
+}
+
+#butonFooter a::after 
+{
+	content: " ⬆";
+	color: white;
+	margin-left: 5px;
+	font-size: 1.2em;
+}
+
+#butonFooter a:hover::after 
+{
+	color: yellow;
+}
+
+#istorie h2:before 
+{
+	content: "📜 ";
+	color: brown;
+	font-size: 1.5em;
+	margin-right: 8px;
+}
+
+#istorie h2:after 
+{
+	content: " 🏰";
+	color: brown;
+	font-size: 1.5em;
+	margin-left: 8px;
+}
+
+
+footer p:before 
+{
+	content: "ℹ️ ";
+	font-size: 1.2rem;
+	margin-right: 5px;
+	color: orange;
+}
+
+#buton
+{
+	position: fixed;
+    left: 20px; 
+    top: 50%;
+    transform: translateY(-50%);
+	background-color: #cc5500;
+	width:10%;
+	height:15%;
+	font-size:2em;
+	color:white;
+	border:yellow 1px solid;
+	border-radius:5px;
+}
+
+.buton_apasat
+{
+	color:black;
+	background-color: yellow;
+	width:200px;
+	height:120px;
+	position:relative;
+	top:50%;
+	left:50%;
+	transform:translateX(-50%);
+	padding:20px;
+	font-weight: 900;
+}

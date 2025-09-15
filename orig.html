@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" type="text/css" href="orig.css">
+    <link rel="icon" type="image/png" href="pics/steag.png">
+    <title>Orase din Romania</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="text/javascript" src="orig.js"></script>
+    
+</head>
+
+<body>
+ 
+   
+    <h1 id="eroare" style="text-align:center;"></h1>
+    
+    <form id="form">
+      <h2 style="text-align: center; margin-bottom: 20px;">Autentificare</h2>
+      <label id="lu" style="font-weight: 1000;">Nume utilizator</label><br>
+      <input type="text" id="user" required><br>
+      <label id="lp" style="font-weight: 1000;">Parola</label><br>
+      <input type="password" id="parola" required><br><br>
+      <button type="submit" id="submit">Logare</button>
+      <br><br>
+      <button type="button" id="showRegister" style="background-color: #4CAF50; color: white; padding: 10px; border: none; cursor: pointer;">Nu ai cont? Înregistrează-te</button>
+    </form>
+
+    <form id="registerForm" style="display: none;">
+      <h2 style="text-align: center; margin-bottom: 20px;">Înregistrare</h2>
+      <label style="font-weight: 1000;">Nume utilizator</label><br>
+      <input type="text" id="registerUser" required minlength="3"><br>
+      <label style="font-weight: 1000;">Parola</label><br>
+      <input type="password" id="registerParola" required minlength="6"><br><br>
+      <button type="submit">Înregistrează-te</button>
+      <br><br>
+      <button type="button" id="showLogin" style="background-color: #008CBA; color: white; padding: 10px; border: none; cursor: pointer;">Înapoi la Login</button>
+      <p id="registerError" style="color: red; text-align: center;"></p>
+    </form>
+    
+
+ <div id="content" >  
+    <header id="inceput">
+        <h1>Welcome to România</h1>
+    </header>
+
+    <nav id="navbar">
+
+        <div id="primajumatate">
+            <img src="pics/steag.png" alt="steag" id="steag">
+            <a href="#galerie">Galerie</a>
+            <a href="#Curiozitati">Curiozitati</a>
+        </div>
+
+		<div class="dropdown">
+            <div id="dropdown-icon">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <div id="dropdown-content">
+                <a href="#galerie" class="dropdown-option">Galerie</a>
+				<a href="#Curiozitati" class="dropdown-option">Curiozitati</a>
+                <a href="iasi.html" class="dropdown-option">Iasi</a>
+                <a href="cluj.html" class="dropdown-option">Cluj</a>
+            </div>
+        </div>
+
+        <ul id="optiuni_meniu">
+            <li><a href="#" >București</a>
+                <ul class="submeniu">
+                    <li ><a href="#" >Obiective</a></li>
+                    <li><a href="metrou.html">Metrou</a></li>
+                </ul>
+            </li>
+            <li><a href="#" >Cluj-Napoca</a>
+                <ul class="submeniu">
+                    <li><a href="cluj.html" >Istorie</a></li>
+                    <li><a href="#">Placeholder</a></li>
+                </ul>
+            </li>
+            <li><a href="#" >Iași</a>
+                <ul class="submeniu">
+                    <li ><a href="iasi.html" style="font-size:1.24em;">Obiective</a></li>
+                    <li><a href="#" style="font-size:1.24em;">Traditii</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+	
+	<main>
+	
+	 <section id="introducere">
+	  <div id="start">
+	   <h2 style="font-family:cursive; text-align:center;" id="text_introducere"><i>Introducere</i></h2>
+	    <p class="iText">România găzduiește numeroase orașe fascinante, fiecare cu propria sa istorie, cultură și identitate. Printre acestea, București, 
+	    Cluj-Napoca și Iași se remarcă drept centre importante ale vieții economice, culturale și academice. Aceste orașe reflectă diversitatea regiunilor 
+		istorice din România – București în Țara Românească, Cluj-Napoca în Transilvania și Iași în Moldova – și atrag turiști, 
+	    studenți și oameni de afaceri din toate colțurile lumii. Fiecare oraș are farmecul său unic, oferind o perspectivă asupra culturii și istoriei românești.
+	    </p>
+	  </div>
+	  
+	  <div id="B">
+	   <h3 >București</h3>
+	    <p class="iTextsub">
+	    București, capitala României, este un oraș vibrant, cunoscut pentru contrastul dintre clădirile istorice și arhitectura modernă. Supranumit cândva 
+	    "Micul Paris" datorită eleganței sale arhitecturale, Bucureștiul își surprinde vizitatorii cu bulevardele largi, clădiri remarcabile precum Palatul 
+	    Parlamentului și o viață de noapte animată. 
+	    Orașul este și principalul centru administrativ al țării, fiind sediul instituțiilor statului și al numeroaselor ambasade, organizații internaționale și companii.
+	    </p>
+	   </div>
+	   
+	  		   
+	   
+	   <div id="CJ">
+	    <h3 >Cluj-Napoca</h3>
+		 <p class="iTextsub">
+		 Cluj-Napoca este inima culturală și academică a Transilvaniei, renumit pentru atmosfera sa tânără și dinamică. Fiind un important centru universitar, cu numeroși studenți din țară și din străinătate, Clujul combină tradiția cu modernitatea și este cunoscut pentru evenimentele sale culturale de anvergură, 
+		 precum festivalurile de film și muzică. Orașul impresionează prin arhitectura sa gotică și barocă și oferă vizitatorilor o
+		 perspectivă unică asupra istoriei și culturii transilvănene.
+		 </p>
+		</div>
+		
+		
+
+        <div id="IS">
+         <h3 >Iași</h3>
+           <p class="iTextsub">
+		   Iași, supranumit „capitala culturală a Moldovei," are o tradiție academică solidă și o moștenire culturală impresionantă. Cu numeroase biserici, muzee, orașul păstrează atmosfera și farmecul de odinioară. 
+		   Iașiul este un centru universitar de prestigiu, renumit pentru Universitatea „Alexandru Ioan Cuza," cea mai veche universitate din România. Orașul este cunoscut și pentru Palatul Culturii,
+		   un simbol al regiunii și un loc ce atrage anual mii de vizitatori interesați de istoria sa.
+           </p>	
+		</div>
+      
+
+		
+	 </section>
+	 
+	 <section id="galerie">
+	 
+	  <h2 id="text_galerie">Galerie de imagini</h2>
+	 <div id="div_gallery">
+	  
+	  <figure class="pozaI">
+	  
+	  <img src="pics/pp.jpg" alt="palat" class="pozaE">
+	  <figcaption class="textPoza">Palatul Parlamentului</figcaption>
+	  <button id="buton_pp" style="background-color:aqua; height: 3em; margin-right:30px; padding:10px;">An finalizare</button>
+	  </figure>
+	  
+	  <figure class="pozaI">
+	  
+	   <img src="pics/pu.jpg" alt="piata" class="pozaE">
+	   <figcaption class="textPoza">Piata Unirii</figcaption>
+	   
+	   </figure>
+	  
+	  <figure class="pozaI">
+	  
+	   <img src="pics/pc.jpg" alt="palat" id="palat" class = "pozaE">
+	   <figcaption class="textPoza">Palatul Culturii</figcaption>
+	   
+	   </figure>
+	  
+	   
+	 </div>
+	 
+	 </section>
+	 
+	 <section id="Curiozitati">
+	  <h2 id="textCuriozitati" >Curiozități despre cele 3 orașe</h2>
+    <div id="containerCuriozitati">
+	
+        <div id="C.B">
+            <h3 class="cSubHeader">București</h3>
+            <p class="cText">Bucureștiul este singura capitală europeană  <b>cu o Deltă în interiorul orașului</b>, Delta Văcărești, un habitat natural pentru sute de specii de plante și animale.</p>
+            <p class="cText">Palatul Parlamentului din București este <b>a doua cea mai mare clădire administrativă din lume</b>, după Pentagonul din Statele Unite.</p>
+        </div>
+		
+		<div id="C.B2">
+	      <p class="cText">
+		    Desi nu exista inca dovezi foarte clare, 
+			legenda spune ca <b> denumirea orasului Bucuresti </b> a fost data de un cioban pe nume Bucur care s-a stabilit in urma cu mult timp pe malurile Dambovitei.
+		  </p>
+		  <p class="cText">
+		     <b>Parcul Cismigiu</b> a fost denumit Dura Negutatorul 
+			 pana in 1779 cand domnitorul Ipsilanti Alexandru a poruncit construirea unei cismele spre iesirea Stirbei Voda de azi pentru o mai buna aprovizionare cu apa.
+		  
+		</div>
+
+        <div id="C.B3">
+          <p class="cText">
+            <b>Prima clădire de beton armat din lume</b>: Bucureștiul găzduiește prima clădire de beton armat construită la nivel mondial – Palatul Telefoanelor. Construit 
+			între 1929 și 1934, Palatul Telefoanelor a fost pentru mult timp cea mai înaltă clădire din oraș și este un exemplu de pionierat arhitectural pentru perioada respectivă.
+           </p>
+
+        </div>		   
+        
+        <div id="C.CJ" >
+            <h3 class="cSubHeader" >Cluj-Napoca</h3>
+            <p class="cText">Cluj-Napoca găzduiește cel mai mare festival de muzică din Europa de Est - <b>Untold</b>, care atrage zeci de mii de participanți anual.</p>
+            <p class="cText">Tot aici se află și <b>Grădina Botanică „Alexandru Borza"</b>, una dintre cele mai mari și diversificate grădini botanice din sud-estul Europei.</p>
+        </div>
+		
+		<div id="C.CJ2">
+	      <p class="cText">
+		    <b>Cu mai mulți ingineri IT pe cap de locuitor decât SUA, China, India sau Rusia</b>, România se dezvoltă într-o destinație foarte atractivă pentru companiile IT. Cluj IT 
+			a fost infiintata in 2012, o companie bazata pe cluster creata ca o retea de companii IT si organizatii conexe. 
+		  </p>
+		  
+		</div>
+		
+		<div id="C.CJ3">
+	      <p class="cText">
+		    Cu toate că numele orașului este Cluj-Napoca, localnicii îi spun simplu "Cluj". Dar dacă privim plăcuțele de la intrare, trei nume vor fi dezvăluite: <b>Cluj, Jolozsvar și Klausenburg</b>.
+			Kolozvar este versiunea în limba maghiară, în timp ce Klausenburg este varianta nemțească.
+		  </p>
+		  
+		</div>
+        
+        <div id="C.I" >
+            <h3 class="cSubHeader">Iași</h3>
+            <p class="cText">Iașiul este cunoscut pentru faptul că aici se află una dintre cele mai vechi universități din România, <b>Universitatea „Alexandru Ioan Cuza"</b>, fondată în 1860.</p>
+			<p class="cText">Prin extinderea lui, Iașul a devenit legendara urbe a celor 7 coline ce poartă numele de: <b>Cetățuia, Galata, Copou, Bucium-Păun, Șorogari, Repedea</b>.</p>
+            
+        </div>
+		
+		<div id="C.I2">
+	      <p class="cText">
+		    Cel mai vechi teatru național din România: Iașiul găzduiește <b>Teatrul Național „Vasile Alecsandri"</b>, cel mai vechi teatru din țară, inaugurat în 1840. 
+			Teatrul este renumit pentru arhitectura sa deosebită și decorul somptuos, iar cortina principală, pictată manual, este o adevărată operă de artă ce reprezintă alegorii ale vieții culturale românești.
+		  </p>
+		  
+		</div>
+		
+		<div id="C.I3">
+	      <p class="cText">
+		    <b>Copoul</b> – locul primului parc public din România: Iașiul găzduiește Parcul Copou, primul parc public amenajat în România, datând din prima jumătate a secolului al XIX-lea.
+			Aici se află și celebrul „Tei al lui Eminescu," unde poetul Mihai Eminescu obișnuia să își găsească inspirația. Copoul este un loc plin de istorie și un simbol cultural important pentru oraș.
+		  </p>
+		  
+		</div>
+    </div>
+	 </section>
+	
+	
+	</main>
+	
+	<footer style="border-top:3px solid black;">
+	<div>
+        <p>&copy; 2024-2025 Orase din Romania. Toate drepturile rezervate.</p>
+        <p>Contact: <a href="dennis-ionut.radoi@s.unibuc.ro" style="color: orange; text-decoration: none;">dennis-ionut.radoi@s.unibuc.ro</a></p>
+        <p>Telefon: +40 723 423 860</p>
+    </div>
+    <div style="margin-top: 10px;" id="butonFooter">
+        
+               
+           <a href="#inceput"> Înapoi sus</a>
+        
+    </div>
+
+    <button id="logout">Delogare</button>
+	
+	</footer>
+</div>	
+    
+</body>
+
+</html>
